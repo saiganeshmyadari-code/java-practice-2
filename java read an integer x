@@ -1,0 +1,11 @@
+import java.until.Scanner;
+
+public class Solution{
+  public static void main(String[] args){
+    Scanner sc=new scanner(System.in);
+    System.out.println("enter the number");
+    intx=sc.nextInt;
+
+  system.out.println(x+"---"(2*x)+"---"+(3*x)+"---"+(4*x));
+  }
+}
